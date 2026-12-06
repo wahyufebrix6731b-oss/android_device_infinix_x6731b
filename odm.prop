@@ -1,0 +1,5 @@
+# Miscellaneous
+dalvik.vm.dex2oat64.enabled=true
+ro.product.marketname=Infinix ZERO 30
+ro.product.odm.tran.device.name.default=Infinix ZERO 30
+
