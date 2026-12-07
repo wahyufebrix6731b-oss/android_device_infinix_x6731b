@@ -102,3 +102,5 @@ PRODUCT_SOONG_NAMESPACES += \
 
 # Inherit the proprietary files
 $(call inherit-product, vendor/infinix/x6731b/x6731b-vendor.mk)
+
+PRODUCT_SOONG_NAMESPACES += hardware/mediatek

@@ -10,6 +10,7 @@ from extract_utils.main import (
 )
 
 namespace_imports = [
+    'hardware/mediatek',
     'device/infinix/x6731b',
 ]
 
