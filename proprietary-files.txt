@@ -2308,7 +2308,7 @@ vendor/bin/hw/vendor.mediatek.hardware.aee@1.1-service
 vendor/bin/hw/vendor.mediatek.hardware.paytrigger@1.0-service
 vendor/bin/hw/vendor.mediatek.hardware.tranHwInfo@1.0-service
 # Disabled Transsion telemetry/diagnostic module: vendor/bin/hw/vendor.storage@1.0-service
-vendor/bin/hw/vendor.tne@1.0-service
+# Disabled Transsion TNE service: vendor/bin/hw/vendor.tne@1.0-service
 # vendor/bin/hw/vendor.transsion.hardware.security.deviceauthen@2.0-service
 # vendor/bin/hw/vendor.transsion.hardware.security.hap@1.0-service
 # vendor/bin/hw/vendor.transsion.hardware.security.trancriticalparavfy@1.0-service
@@ -4142,3 +4142,7 @@ vendor/lib/libprotobuf-cpp-full-3.9.1.so
 vendor/lib/libprotobuf-cpp-lite-3.9.1.so
 vendor/lib64/libprotobuf-cpp-full-3.9.1.so
 vendor/lib64/libprotobuf-cpp-lite-3.9.1.so
+
+# Normalized GNSS, Camera HAL, and C++ runtime prebuilts
+vendor/lib64/hw/android.hardware.gnss-impl-mediatek.so
+vendor/lib64/libc++_shared.so
