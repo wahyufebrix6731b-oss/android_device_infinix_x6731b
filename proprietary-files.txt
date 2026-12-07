@@ -2302,12 +2302,12 @@ vendor/app/mcRegistry/abcd270ea5c44c58bcd3384a2fa2539e.tabin
 vendor/app/mcRegistry/ce4550edbcb1662566b006ebcb303050.tabin
 vendor/app/mcRegistry/df1edda8627911e980ae507b9d9a7e7d.tabin
 vendor/app/mcRegistry/e97c270ea5c44c58bcd3384a2fa2539e.tabin
-vendor/bin/hw/trandatacenter
-vendor/bin/hw/tranradionet
+# Disabled Transsion telemetry/diagnostic module: vendor/bin/hw/trandatacenter
+# Disabled Transsion telemetry/diagnostic module: vendor/bin/hw/tranradionet
 vendor/bin/hw/vendor.mediatek.hardware.aee@1.1-service
 vendor/bin/hw/vendor.mediatek.hardware.paytrigger@1.0-service
 vendor/bin/hw/vendor.mediatek.hardware.tranHwInfo@1.0-service
-vendor/bin/hw/vendor.storage@1.0-service
+# Disabled Transsion telemetry/diagnostic module: vendor/bin/hw/vendor.storage@1.0-service
 vendor/bin/hw/vendor.tne@1.0-service
 # vendor/bin/hw/vendor.transsion.hardware.security.deviceauthen@2.0-service
 # vendor/bin/hw/vendor.transsion.hardware.security.hap@1.0-service
@@ -2319,7 +2319,7 @@ vendor/bin/mt6789/dumpfaultd.mt6789
 vendor/bin/mt6789/jpegtool
 vendor/bin/mt6789/v3avpud.mt6789
 vendor/bin/AgentTest
-vendor/bin/TransSchedTest
+# Disabled Transsion telemetry/diagnostic module: vendor/bin/TransSchedTest
 vendor/bin/aee_aedv64_v2
 vendor/bin/aee_dumpstatev_v2
 vendor/bin/aeev_v2
@@ -2382,8 +2382,8 @@ vendor/bin/tran_ihh
 vendor/bin/tran_ihh_cloudctl
 vendor/bin/tran_ocp
 vendor/bin/tran_tinymix
-vendor/bin/tranlog
-vendor/bin/tranlogconfig
+# Disabled Transsion telemetry/diagnostic module: vendor/bin/tranlog
+# Disabled Transsion telemetry/diagnostic module: vendor/bin/tranlogconfig
 # Duplicate module: vendor/bin/v3avpud.mt6789
 vendor/bin/verify_para
 vendor/bin/wfca
@@ -3718,7 +3718,7 @@ vendor/lib/libstfaceunlockppl.so
 vendor/lib/libtflite_mtk.so
 vendor/lib/libthha.so
 vendor/lib/libtlcWidevineModularDrm.so
-vendor/lib/libtranDatacenter.so
+# Disabled Transsion telemetry/diagnostic module: vendor/lib/libtranDatacenter.so
 vendor/lib/libtrancrypto.so
 vendor/lib/libtranradionet_mtk.so
 vendor/lib/libtranslator_mapi_v3.0.so
@@ -4046,8 +4046,8 @@ vendor/lib64/libstfaceunlockppl.so
 vendor/lib64/libtflite_mtk.so
 vendor/lib64/libthha.so
 vendor/lib64/libtlcWidevineModularDrm.so
-vendor/lib64/libtnev.so
-vendor/lib64/libtranDatacenter.so
+# Disabled Transsion telemetry/diagnostic module: vendor/lib64/libtnev.so
+# Disabled Transsion telemetry/diagnostic module: vendor/lib64/libtranDatacenter.so
 vendor/lib64/libtrancrypto.so
 vendor/lib64/libtranradionet_mtk.so
 vendor/lib64/libtranslator_mapi_v3.0.so
@@ -4136,3 +4136,9 @@ vendor/rw.prop
 # Removed AOSP shared library dependencies
 vendor/lib/libpixelflinger.so
 vendor/lib64/libpixelflinger.so
+
+# Required prebuilt shared libraries for DRM & Camera
+vendor/lib/libprotobuf-cpp-full-3.9.1.so
+vendor/lib/libprotobuf-cpp-lite-3.9.1.so
+vendor/lib64/libprotobuf-cpp-full-3.9.1.so
+vendor/lib64/libprotobuf-cpp-lite-3.9.1.so
