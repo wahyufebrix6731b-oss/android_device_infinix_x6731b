@@ -9,10 +9,15 @@ on:
       - 'README.md'
       - '.github/**'
 
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
 jobs:
   test-compile:
     name: Check Syntax & Build Boot Images
     runs-on: ubuntu-22.04
+    timeout-minutes: 350
 
     steps:
       - name: Free up disk space & prepare /mnt storage
@@ -65,16 +70,27 @@ jobs:
           # Gelombang 2: Sync sisa repositori termasuk tree Infinix X6731B
           repo sync -c --no-clone-bundle --no-tags -j4 $(repo list -p | grep -vE '^prebuilts/')
           rm -rf /home/runner/rom/.repo
+
+          # Aktifkan 8 GB swap pada / setelah .repo dihapus & nonaktifkan systemd-oomd
+          sudo systemctl stop systemd-oomd || true
+          sudo fallocate -l 8G /swapfile
+          sudo chmod 600 /swapfile
+          sudo mkswap /swapfile
+          sudo swapon /swapfile
+          free -h
           df -h
 
       - name: Validate Makefiles & Build Boot Images
         run: |
           cd /home/runner/rom
           export OUT_DIR=/mnt/out
+          export GOGC=40
+          export GOMEMLIMIT=11GiB
+          export GOMAXPROCS=2
           source build/envsetup.sh
           lunch lineage_x6731b-bp1a-userdebug || lunch lineage_x6731b-userdebug
-          m nothing
-          m bootimage vendorbootimage dtboimage
+          m -j2 nothing
+          m -j2 bootimage vendorbootimage dtboimage
 
       - name: Upload built boot images
         uses: actions/upload-artifact@v4
