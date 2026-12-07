@@ -22,8 +22,8 @@ jobs:
           sudo apt-get clean
           sudo docker system prune -af || true
           sudo chown -R $USER:$USER /mnt
-          mkdir -p /home/runner/rom /mnt/prebuilts /mnt/out
-          ln -s /mnt/prebuilts /home/runner/rom/prebuilts
+          mkdir -p /home/runner/rom/prebuilts /mnt/prebuilts /mnt/out
+          sudo mount --bind /mnt/prebuilts /home/runner/rom/prebuilts
           df -h
 
       - name: Install Android build dependencies
@@ -57,7 +57,7 @@ jobs:
           repo init -u https://github.com/LineageOS/android.git -b lineage-22.2 --depth=1
           git clone https://github.com/wahyufebrix6731b-oss/local_manifests.git -b lineage-22.2 .repo/local_manifests
 
-          # Gelombang 1: Sync prebuilts -> /mnt/prebuilts, lalu hapus file .pack tanpa merusak .git
+          # Gelombang 1: Sync prebuilts ke /mnt/prebuilts, lalu hapus file .pack
           repo sync -c --no-clone-bundle --no-tags -j4 $(repo list -p | grep -E '^prebuilts/')
           find .repo/project-objects -path "*prebuilts*" -name "*.pack" -delete
           df -h
