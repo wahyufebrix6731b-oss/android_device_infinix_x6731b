@@ -15,10 +15,14 @@ jobs:
     runs-on: ubuntu-22.04
 
     steps:
-      - name: Free up runner disk space
+      - name: Free up disk space & prepare /mnt storage
         run: |
-          sudo rm -rf /usr/share/dotnet /opt/ghc /usr/local/share/boost /usr/local/lib/android
+          sudo swapoff -a || true
+          sudo rm -rf /mnt/swapfile /usr/share/dotnet /opt/ghc /usr/local/share/boost /usr/local/lib/android
+          sudo apt-get clean
           sudo docker system prune -af || true
+          sudo chown -R $USER:$USER /mnt
+          mkdir -p /mnt/repo-objects/project-objects /mnt/repo-objects/projects /mnt/out
           df -h
 
       - name: Install Android build dependencies
@@ -50,12 +54,20 @@ jobs:
         run: |
           mkdir -p ~/rom && cd ~/rom
           repo init -u https://github.com/LineageOS/android.git -b lineage-22.2 --depth=1 --git-lfs
+          cp -a .repo/project-objects/. /mnt/repo-objects/project-objects/
+          cp -a .repo/projects/. /mnt/repo-objects/projects/
+          rm -rf .repo/project-objects .repo/projects
+          ln -s /mnt/repo-objects/project-objects .repo/project-objects
+          ln -s /mnt/repo-objects/projects .repo/projects
           git clone https://github.com/wahyufebrix6731b-oss/local_manifests.git -b lineage-22.2 .repo/local_manifests
           repo sync -c --no-clone-bundle --no-tags --optimized-fetch --prune -j$(nproc)
+          rm -rf ~/rom/.repo /mnt/repo-objects
+          df -h
 
       - name: Validate Makefiles & Build Boot Images
         run: |
           cd ~/rom
+          export OUT_DIR=/mnt/out
           source build/envsetup.sh
           lunch lineage_x6731b-bp1a-userdebug || lunch lineage_x6731b-userdebug
           m nothing
@@ -66,6 +78,6 @@ jobs:
         with:
           name: x6731b-boot-images
           path: |
-            ~/rom/out/target/product/x6731b/boot.img
-            ~/rom/out/target/product/x6731b/vendor_boot.img
-            ~/rom/out/target/product/x6731b/dtbo.img
+            /mnt/out/target/product/x6731b/boot.img
+            /mnt/out/target/product/x6731b/vendor_boot.img
+            /mnt/out/target/product/x6731b/dtbo.img
