@@ -51,26 +51,19 @@ jobs:
             git config --global url."https://${GH_TOKEN}@github.com/".insteadOf "https://github.com/"
           fi
 
-      - name: Sync LineageOS source in 3 stages & X6731B trees
+      - name: Sync LineageOS source in 2 waves & X6731B trees
         run: |
           cd /home/runner/rom
           repo init -u https://github.com/LineageOS/android.git -b lineage-22.2 --depth=1
           git clone https://github.com/wahyufebrix6731b-oss/local_manifests.git -b lineage-22.2 .repo/local_manifests
 
-          # Gelombang 1: prebuilts -> /mnt/prebuilts (~21 GB)
+          # Gelombang 1: Sync prebuilts -> /mnt/prebuilts, lalu hapus file .pack tanpa merusak .git
           repo sync -c --no-clone-bundle --no-tags -j4 $(repo list -p | grep -E '^prebuilts/')
-          find /mnt/prebuilts -name ".git" -exec rm -rf {} +
-          rm -rf .repo/project-objects/* .repo/projects/*
+          find .repo/project-objects -path "*prebuilts*" -name "*.pack" -delete
           df -h
 
-          # Gelombang 2: external, frameworks, packages, cts, test -> / (~21 GB)
-          repo sync -c --no-clone-bundle --no-tags -j4 $(repo list -p | grep -E '^(external|frameworks|packages|cts|test)/')
-          find external frameworks packages cts test -name ".git" -exec rm -rf {} +
-          rm -rf .repo/project-objects/* .repo/projects/*
-          df -h
-
-          # Gelombang 3: build, device, vendor, kernel, hardware, system (~14 GB)
-          repo sync -c --no-clone-bundle --no-tags -j4 $(repo list -p | grep -vE '^(prebuilts|external|frameworks|packages|cts|test)/')
+          # Gelombang 2: Sync sisa repositori termasuk tree Infinix X6731B
+          repo sync -c --no-clone-bundle --no-tags -j4 $(repo list -p | grep -vE '^prebuilts/')
           rm -rf /home/runner/rom/.repo
           df -h
 
