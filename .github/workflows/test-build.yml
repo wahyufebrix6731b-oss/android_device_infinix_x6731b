@@ -18,7 +18,7 @@ jobs:
       - name: Free up disk space & prepare /mnt storage
         run: |
           sudo swapoff -a || true
-          sudo rm -rf /mnt/swapfile /usr/share/dotnet /opt/ghc /usr/local/share/boost /usr/local/lib/android /opt/hostedtoolcache /usr/share/swift /usr/local/.ghcup
+          sudo rm -rf /mnt/swapfile /usr/share/dotnet /opt/ghc /usr/local/share/boost /usr/local/lib/android /opt/hostedtoolcache /usr/share/swift /usr/local/.ghcup /opt/az /usr/share/miniconda /usr/local/lib/node_modules
           sudo apt-get clean
           sudo docker system prune -af || true
           sudo chown -R $USER:$USER /mnt
@@ -53,12 +53,19 @@ jobs:
       - name: Sync LineageOS shallow source & X6731B trees
         run: |
           cd /mnt/rom
-          repo init -u https://github.com/LineageOS/android.git -b lineage-22.2 --depth=1 --git-lfs
+          repo init -u https://github.com/LineageOS/android.git -b lineage-22.2 --depth=1
           rm -rf .repo/project-objects .repo/projects
           ln -s /tmp/repo-objects/project-objects .repo/project-objects
           ln -s /tmp/repo-objects/projects .repo/projects
           git clone https://github.com/wahyufebrix6731b-oss/local_manifests.git -b lineage-22.2 .repo/local_manifests
-          repo sync -c --no-clone-bundle --no-tags --optimized-fetch --prune -j4
+
+          # Tahap 1: Sync prebuilts & external lalu bersihkan cache .git-nya (~25 GB)
+          repo list -p | grep -E '^(prebuilts|external)/' | xargs -n 32 repo sync -c --no-clone-bundle --no-tags -j4
+          find /mnt/rom/prebuilts /mnt/rom/external -name ".git" -exec rm -rf {} +
+          rm -rf /tmp/repo-objects/project-objects/* /tmp/repo-objects/projects/*
+
+          # Tahap 2: Sync sisa repositori termasuk tree Infinix X6731B
+          repo list -p | grep -vE '^(prebuilts|external)/' | xargs -n 32 repo sync -c --no-clone-bundle --no-tags -j4
           rm -rf /mnt/rom/.repo /tmp/repo-objects
           df -h
 
