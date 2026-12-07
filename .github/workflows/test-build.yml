@@ -22,14 +22,15 @@ jobs:
           sudo apt-get clean
           sudo docker system prune -af || true
           sudo chown -R $USER:$USER /mnt
-          mkdir -p /mnt/rom /tmp/repo-objects/project-objects /tmp/repo-objects/projects /tmp/out
+          mkdir -p /home/runner/rom /mnt/prebuilts /mnt/out
+          ln -s /mnt/prebuilts /home/runner/rom/prebuilts
           df -h
 
       - name: Install Android build dependencies
         run: |
           sudo apt-get update
           sudo apt-get install -y bc bison build-essential ccache curl flex \
-            g++-multilib gcc-multilib git git-lfs gnupg gperf imagemagick \
+            g++-multilib gcc-multilib git gnupg gperf imagemagick \
             lib32readline-dev lib32z1-dev liblz4-tool libncurses5-dev \
             libsdl1.2-dev libssl-dev libxml2 libxml2-utils lzop pngcrush \
             rsync schedtool squashfs-tools xsltproc zip zlib1g-dev \
@@ -50,29 +51,33 @@ jobs:
             git config --global url."https://${GH_TOKEN}@github.com/".insteadOf "https://github.com/"
           fi
 
-      - name: Sync LineageOS shallow source & X6731B trees
+      - name: Sync LineageOS source in 3 stages & X6731B trees
         run: |
-          cd /mnt/rom
+          cd /home/runner/rom
           repo init -u https://github.com/LineageOS/android.git -b lineage-22.2 --depth=1
-          rm -rf .repo/project-objects .repo/projects
-          ln -s /tmp/repo-objects/project-objects .repo/project-objects
-          ln -s /tmp/repo-objects/projects .repo/projects
           git clone https://github.com/wahyufebrix6731b-oss/local_manifests.git -b lineage-22.2 .repo/local_manifests
 
-          # Tahap 1: Sync prebuilts & external lalu bersihkan cache .git-nya (~25 GB)
-          repo list -p | grep -E '^(prebuilts|external)/' | xargs -n 32 repo sync -c --no-clone-bundle --no-tags -j4
-          find /mnt/rom/prebuilts /mnt/rom/external -name ".git" -exec rm -rf {} +
-          rm -rf /tmp/repo-objects/project-objects/* /tmp/repo-objects/projects/*
+          # Gelombang 1: prebuilts -> /mnt/prebuilts (~21 GB)
+          repo sync -c --no-clone-bundle --no-tags -j4 $(repo list -p | grep -E '^prebuilts/')
+          find /mnt/prebuilts -name ".git" -exec rm -rf {} +
+          rm -rf .repo/project-objects/* .repo/projects/*
+          df -h
 
-          # Tahap 2: Sync sisa repositori termasuk tree Infinix X6731B
-          repo list -p | grep -vE '^(prebuilts|external)/' | xargs -n 32 repo sync -c --no-clone-bundle --no-tags -j4
-          rm -rf /mnt/rom/.repo /tmp/repo-objects
+          # Gelombang 2: external, frameworks, packages, cts, test -> / (~21 GB)
+          repo sync -c --no-clone-bundle --no-tags -j4 $(repo list -p | grep -E '^(external|frameworks|packages|cts|test)/')
+          find external frameworks packages cts test -name ".git" -exec rm -rf {} +
+          rm -rf .repo/project-objects/* .repo/projects/*
+          df -h
+
+          # Gelombang 3: build, device, vendor, kernel, hardware, system (~14 GB)
+          repo sync -c --no-clone-bundle --no-tags -j4 $(repo list -p | grep -vE '^(prebuilts|external|frameworks|packages|cts|test)/')
+          rm -rf /home/runner/rom/.repo
           df -h
 
       - name: Validate Makefiles & Build Boot Images
         run: |
-          cd /mnt/rom
-          export OUT_DIR=/tmp/out
+          cd /home/runner/rom
+          export OUT_DIR=/mnt/out
           source build/envsetup.sh
           lunch lineage_x6731b-bp1a-userdebug || lunch lineage_x6731b-userdebug
           m nothing
@@ -83,6 +88,6 @@ jobs:
         with:
           name: x6731b-boot-images
           path: |
-            /tmp/out/target/product/x6731b/boot.img
-            /tmp/out/target/product/x6731b/vendor_boot.img
-            /tmp/out/target/product/x6731b/dtbo.img
+            /mnt/out/target/product/x6731b/boot.img
+            /mnt/out/target/product/x6731b/vendor_boot.img
+            /mnt/out/target/product/x6731b/dtbo.img
