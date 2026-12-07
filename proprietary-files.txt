@@ -4132,3 +4132,7 @@ vendor/build.prop.bak
 vendor/libnfc-nxp_RF.conf
 vendor/ro.prop
 vendor/rw.prop
+
+# Removed AOSP shared library dependencies
+vendor/lib/libpixelflinger.so
+vendor/lib64/libpixelflinger.so
