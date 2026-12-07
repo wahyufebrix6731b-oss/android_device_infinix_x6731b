@@ -54,8 +54,6 @@ jobs:
         run: |
           mkdir -p ~/rom && cd ~/rom
           repo init -u https://github.com/LineageOS/android.git -b lineage-22.2 --depth=1 --git-lfs
-          cp -a .repo/project-objects/. /mnt/repo-objects/project-objects/
-          cp -a .repo/projects/. /mnt/repo-objects/projects/
           rm -rf .repo/project-objects .repo/projects
           ln -s /mnt/repo-objects/project-objects .repo/project-objects
           ln -s /mnt/repo-objects/projects .repo/projects
