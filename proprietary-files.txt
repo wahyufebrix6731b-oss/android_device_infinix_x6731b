@@ -1918,7 +1918,7 @@ vendor/lib/libMtkOmxMp3Dec.so
 vendor/lib/libadpcmdec_mtk.so
 # Disabled (provided by LineageOS vendor_available): vendor/lib/libcodec2_hidl@1.1.so
 # Disabled (provided by LineageOS vendor_available): vendor/lib/libcodec2_hidl@1.2.so
-vendor/lib/libcodec2_hidl_plugin.so
+# Disabled (use AOSP libcodec2_hidl_plugin): vendor/lib/libcodec2_hidl_plugin.so
 vendor/lib/libcodec2_mtk_c2store.so
 vendor/lib/libcodec2_mtk_vdec.so
 vendor/lib/libcodec2_mtk_venc.so
@@ -1941,7 +1941,7 @@ vendor/lib64/libMtkOmxCore.so
 vendor/lib64/libadpcmdec_mtk.so
 # Disabled (provided by LineageOS vendor_available): vendor/lib64/libcodec2_hidl@1.1.so
 # Disabled (provided by LineageOS vendor_available): vendor/lib64/libcodec2_hidl@1.2.so
-vendor/lib64/libcodec2_hidl_plugin.so
+# Disabled (use AOSP libcodec2_hidl_plugin): vendor/lib64/libcodec2_hidl_plugin.so
 vendor/lib64/libcodec2_mtk_c2store.so
 vendor/lib64/libcodec2_mtk_vdec.so
 vendor/lib64/libcodec2_mtk_venc.so
