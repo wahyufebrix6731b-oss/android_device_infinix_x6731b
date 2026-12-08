@@ -18,12 +18,12 @@ vendor/lib/framework-permission-aidl-cpp.so
 vendor/lib/libaedv.so
 vendor/lib/libalsautils.so
 vendor/lib/libaudioclient_aidl_conversion.so
-vendor/lib/libaudiofoundation.so
+# Disabled (provided by LineageOS vendor_available): vendor/lib/libaudiofoundation.so
 vendor/lib/libaudiotoolkit_vendor.so
 vendor/lib/libbwc.so
 vendor/lib/libladder.so
-vendor/lib/libshmemcompat.so
-vendor/lib/libshmemutil.so
+# Disabled (provided by LineageOS vendor_available): vendor/lib/libshmemcompat.so
+# Disabled (provided by LineageOS vendor_available): vendor/lib/libshmemutil.so
 vendor/lib/shared-file-region-aidl-cpp.so
 vendor/lib/vendor.mediatek.hardware.audio@6.1.so
 vendor/lib/vendor.mediatek.hardware.audio@7.1.so
@@ -42,12 +42,12 @@ vendor/lib64/framework-permission-aidl-cpp.so
 vendor/lib64/libaedv.so
 vendor/lib64/libalsautils.so
 vendor/lib64/libaudioclient_aidl_conversion.so
-vendor/lib64/libaudiofoundation.so
+# Disabled (provided by LineageOS vendor_available): vendor/lib64/libaudiofoundation.so
 vendor/lib64/libaudiotoolkit_vendor.so
 vendor/lib64/libbwc.so
 vendor/lib64/libladder.so
-vendor/lib64/libshmemcompat.so
-vendor/lib64/libshmemutil.so
+# Disabled (provided by LineageOS vendor_available): vendor/lib64/libshmemcompat.so
+# Disabled (provided by LineageOS vendor_available): vendor/lib64/libshmemutil.so
 vendor/lib64/shared-file-region-aidl-cpp.so
 vendor/lib64/vendor.mediatek.hardware.audio@6.1.so
 vendor/lib64/vendor.mediatek.hardware.audio@7.1.so
@@ -1916,21 +1916,21 @@ vendor/lib/libMtkOmxCore.so
 vendor/lib/libMtkOmxGsmDec.so
 vendor/lib/libMtkOmxMp3Dec.so
 vendor/lib/libadpcmdec_mtk.so
-vendor/lib/libcodec2_hidl@1.1.so
-vendor/lib/libcodec2_hidl@1.2.so
+# Disabled (provided by LineageOS vendor_available): vendor/lib/libcodec2_hidl@1.1.so
+# Disabled (provided by LineageOS vendor_available): vendor/lib/libcodec2_hidl@1.2.so
 vendor/lib/libcodec2_hidl_plugin.so
 vendor/lib/libcodec2_mtk_c2store.so
 vendor/lib/libcodec2_mtk_vdec.so
 vendor/lib/libcodec2_mtk_venc.so
-vendor/lib/libcodec2_soft_common.so
+# Disabled (provided by LineageOS vendor_available): vendor/lib/libcodec2_soft_common.so
 vendor/lib/libcodec2_vpp_qt_plugin.so
 vendor/lib/libcodec2_vpp_rs_plugin.so
 vendor/lib/libformatter.so
 vendor/lib/libmp3dec_mtk.so
 vendor/lib/libmtkperf_client_vendor.so
-vendor/lib/libsfplugin_ccodec_utils.so
-vendor/lib/libstagefright_bufferpool@2.0.1.so
-vendor/lib/libstagefright_softomx_plugin.so
+# Disabled (provided by LineageOS vendor_available): vendor/lib/libsfplugin_ccodec_utils.so
+# Disabled (provided by LineageOS vendor_available): vendor/lib/libstagefright_bufferpool@2.0.1.so
+# Disabled (provided by LineageOS vendor_available): vendor/lib/libstagefright_softomx_plugin.so
 vendor/lib/libstagefrighthw.so
 vendor/lib/libvcodec_oal.so
 # Duplicate module: vendor/lib/libvcodec_utility.so
@@ -1939,20 +1939,20 @@ vendor/lib/libvcodec_utility_plat.mt6789.so
 vendor/lib/libvpud_vcodec.so
 vendor/lib64/libMtkOmxCore.so
 vendor/lib64/libadpcmdec_mtk.so
-vendor/lib64/libcodec2_hidl@1.1.so
-vendor/lib64/libcodec2_hidl@1.2.so
+# Disabled (provided by LineageOS vendor_available): vendor/lib64/libcodec2_hidl@1.1.so
+# Disabled (provided by LineageOS vendor_available): vendor/lib64/libcodec2_hidl@1.2.so
 vendor/lib64/libcodec2_hidl_plugin.so
 vendor/lib64/libcodec2_mtk_c2store.so
 vendor/lib64/libcodec2_mtk_vdec.so
 vendor/lib64/libcodec2_mtk_venc.so
-vendor/lib64/libcodec2_soft_common.so
+# Disabled (provided by LineageOS vendor_available): vendor/lib64/libcodec2_soft_common.so
 vendor/lib64/libcodec2_vpp_qt_plugin.so
 vendor/lib64/libcodec2_vpp_rs_plugin.so
 vendor/lib64/libformatter.so
 vendor/lib64/libmp3dec_mtk.so
 vendor/lib64/libmtkperf_client_vendor.so
-vendor/lib64/libsfplugin_ccodec_utils.so
-vendor/lib64/libstagefright_bufferpool@2.0.1.so
+# Disabled (provided by LineageOS vendor_available): vendor/lib64/libsfplugin_ccodec_utils.so
+# Disabled (provided by LineageOS vendor_available): vendor/lib64/libstagefright_bufferpool@2.0.1.so
 vendor/lib64/libstagefrighthw.so
 vendor/lib64/libvcodec_oal.so
 
@@ -2159,7 +2159,7 @@ vendor/etc/init/android.hardware.security.keymint-service.trustonic.rc
 vendor/etc/vintf/manifest/android.hardware.security.keymint-service.trustonic.xml
 vendor/etc/vintf/manifest/android.hardware.security.secureclock-service.trustonic.xml
 vendor/etc/vintf/manifest/android.hardware.security.sharedsecret-service.trustonic.xml
-vendor/lib64/libcppbor_external.so
+# Disabled (provided by LineageOS vendor_available): vendor/lib64/libcppbor_external.so
 
 # Sensors
 vendor/bin/hw/android.hardware.sensors@2.0-service.multihal-mediatek
@@ -3648,7 +3648,7 @@ vendor/lib/libdre.so
 vendor/lib/libdtsdsec.so
 vendor/lib/libdynamiclog.so
 vendor/lib/libfgauge_gm30.so
-vendor/lib/libflatbuffers-cpp.so
+# Disabled (provided by LineageOS vendor_available): vendor/lib/libflatbuffers-cpp.so
 # Duplicate module: vendor/lib/libgpudataproducer.so
 vendor/lib/libgz_gp_client.so
 vendor/lib/libgz_uree.so
@@ -3742,7 +3742,7 @@ vendor/lib/libvp8enc_sa.ca7.so
 vendor/lib/libvp9dec_sa.ca7.so
 vendor/lib/libvpu5.so
 # Duplicate module: vendor/lib/libvpudv3a_vcodec.so
-vendor/lib/libvpx.so
+# Disabled (provided by LineageOS vendor_available): vendor/lib/libvpx.so
 vendor/lib/libwapi.so
 vendor/lib/libwpa_client.so
 vendor/lib/meta_wifi_data.so
@@ -3934,7 +3934,7 @@ vendor/lib64/libaudioprimarydevicehalifclient.so
 vendor/lib64/libaudiosmartpamtk.so
 vendor/lib64/libaurisysdemo.so
 vendor/lib64/libbessound_hd_mtk_vendor.so
-vendor/lib64/libbinderdebug.so
+# Disabled (provided by LineageOS vendor_available): vendor/lib64/libbinderdebug.so
 vendor/lib64/libblisrc32_vendor.so
 vendor/lib64/libbluetooth_hw_test.so
 vendor/lib64/libbluetooth_mtk_pure.so
@@ -3963,7 +3963,7 @@ vendor/lib64/libdtsdsec.so
 vendor/lib64/libdynamiclog.so
 vendor/lib64/libfft_vendor.so
 vendor/lib64/libfgauge_gm30.so
-vendor/lib64/libflatbuffers-cpp.so
+# Disabled (provided by LineageOS vendor_available): vendor/lib64/libflatbuffers-cpp.so
 # Duplicate module: vendor/lib64/libgpudataproducer.so
 vendor/lib64/libgwsd-ril.so
 vendor/lib64/libgwsdv2-ril.so
