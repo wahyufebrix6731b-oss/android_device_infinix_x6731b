@@ -129,3 +129,6 @@ TARGET_COPY_OUT_ODM_DLKM := odm_dlkm
 
 # Inherit the proprietary files
 include vendor/infinix/x6731b/BoardConfigVendor.mk
+
+# Vendor HAL compatibility matrix
+DEVICE_FRAMEWORK_COMPATIBILITY_MATRIX_FILE += device/infinix/x6731b/device_framework_matrix.xml
