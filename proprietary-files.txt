@@ -2323,7 +2323,7 @@ vendor/bin/AgentTest
 vendor/bin/aee_aedv64_v2
 vendor/bin/aee_dumpstatev_v2
 vendor/bin/aeev_v2
-vendor/bin/applypatch
+# Disabled (AOSP recovery/OTA binary): vendor/bin/applypatch
 vendor/bin/atcid
 vendor/bin/audiocmdservice_atci
 vendor/bin/autobt
