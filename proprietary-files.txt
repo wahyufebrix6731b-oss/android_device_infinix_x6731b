@@ -3501,7 +3501,7 @@ vendor/firmware/wifi.cfg
 # vendor/framework/com.transsion.tranfacsdk.jar
 vendor/lib/hw/audio_policy.stub.so
 vendor/lib/hw/awinic.audio.effect.so
-vendor/lib/hw/face.default.so
+# Disabled Transsion proprietary face unlock HAL: vendor/lib/hw/face.default.so
 vendor/lib/hw/libMcGatekeeper.so
 vendor/lib/hw/paytrigger.trustonic.so
 vendor/lib/hw/thermal_hal.so
@@ -3768,7 +3768,7 @@ vendor/lib/vendor.mediatek.hardware.power@1.1.so
 vendor/lib64/hw/mt6789/vendor.mediatek.hardware.camera.ccap@1.0-impl.so
 vendor/lib64/hw/audio_policy.stub.so
 vendor/lib64/hw/awinic.audio.effect.so
-vendor/lib64/hw/face.default.so
+# Disabled Transsion proprietary face unlock HAL: vendor/lib64/hw/face.default.so
 vendor/lib64/hw/haptic_core.default.so
 vendor/lib64/hw/libMcGatekeeper.so
 vendor/lib64/hw/paytrigger.trustonic.so
