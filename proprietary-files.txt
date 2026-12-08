@@ -3299,7 +3299,7 @@ vendor/etc/vintf/manifest/manifest_apuware_apusys.xml
 vendor/etc/vintf/manifest/manifest_apuware_hmp.xml
 vendor/etc/vintf/manifest/manifest_apuware_utils.xml
 vendor/etc/vintf/manifest/manifest_cameraprovider.xml
-vendor/etc/vintf/manifest/manifest_face_default.xml
+# Disabled (duplicate install target in LineageOS): vendor/etc/vintf/manifest/manifest_face_default.xml
 vendor/etc/vintf/manifest/manifest_fingerprint.xml
 vendor/etc/vintf/manifest/manifest_hwcomposer.xml
 vendor/etc/vintf/manifest/manifest_media_c2_V1_1_default.xml
