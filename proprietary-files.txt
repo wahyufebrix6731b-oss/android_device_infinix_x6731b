@@ -2030,15 +2030,15 @@ vendor/etc/init/vendor.mediatek.hardware.mtkpower@1.0-service.rc
 # Disabled (provided by LineageOS AIDL/system vendor_available): vendor/lib/hw/power.default.so
 vendor/lib/hw/vendor.mediatek.hardware.mtkpower@1.2-impl.so
 vendor/lib/libpower_timer.so
-vendor/lib/vendor.mediatek.hardware.mtkpower@1.0.so
-vendor/lib/vendor.mediatek.hardware.mtkpower@1.1.so
-vendor/lib/vendor.mediatek.hardware.mtkpower@1.2.so
+# Disabled (provided by LineageOS HIDL/system_ext vendor_available): vendor/lib/vendor.mediatek.hardware.mtkpower@1.0.so
+# Disabled (provided by LineageOS HIDL/system_ext vendor_available): vendor/lib/vendor.mediatek.hardware.mtkpower@1.1.so
+# Disabled (provided by LineageOS HIDL/system_ext vendor_available): vendor/lib/vendor.mediatek.hardware.mtkpower@1.2.so
 # Disabled (provided by LineageOS AIDL/system vendor_available): vendor/lib64/hw/power.default.so
 vendor/lib64/hw/vendor.mediatek.hardware.mtkpower@1.2-impl.so
 vendor/lib64/libpower_timer.so
-vendor/lib64/vendor.mediatek.hardware.mtkpower@1.0.so
-vendor/lib64/vendor.mediatek.hardware.mtkpower@1.1.so
-vendor/lib64/vendor.mediatek.hardware.mtkpower@1.2.so
+# Disabled (provided by LineageOS HIDL/system_ext vendor_available): vendor/lib64/vendor.mediatek.hardware.mtkpower@1.0.so
+# Disabled (provided by LineageOS HIDL/system_ext vendor_available): vendor/lib64/vendor.mediatek.hardware.mtkpower@1.1.so
+# Disabled (provided by LineageOS HIDL/system_ext vendor_available): vendor/lib64/vendor.mediatek.hardware.mtkpower@1.2.so
 
 # Radio
 # Duplicate module: system_ext/lib/vendor.mediatek.hardware.mtkradioex@3.0.so
