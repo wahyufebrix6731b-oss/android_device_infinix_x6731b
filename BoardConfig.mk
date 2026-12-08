@@ -13,11 +13,10 @@ AB_OTA_PARTITIONS += \
     vbmeta_system \
     vbmeta_vendor \
     system_ext \
-    odm_dlkm \
     system \
     vendor_dlkm \
     boot \
-    init_boot \
+    init_boot
 BOARD_USES_RECOVERY_AS_BOOT := true
 
 # Architecture
