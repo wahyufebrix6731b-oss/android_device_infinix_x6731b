@@ -246,7 +246,7 @@ vendor/lib64/vendor.mediatek.hardware.bluetooth.audio@2.2.so
 # Boot
 vendor/bin/hw/android.hardware.boot@1.2-service
 vendor/etc/init/android.hardware.boot@1.2-service.rc
-vendor/etc/vintf/manifest/android.hardware.boot@1.2.xml
+# Disabled (already installed by HAL/source tree): vendor/etc/vintf/manifest/android.hardware.boot@1.2.xml
 
 # Camera
 system_ext/lib64/libarcsoft_chart_free_calibration.so
