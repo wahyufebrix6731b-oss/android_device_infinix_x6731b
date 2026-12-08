@@ -3,52 +3,52 @@
 # Audio
 vendor/bin/hw/android.hardware.audio.service.mediatek
 vendor/etc/init/android.hardware.audio.service.mediatek.rc
-vendor/lib/hw/android.hardware.audio.effect@6.0-impl.so
-vendor/lib/hw/android.hardware.audio.effect@7.0-impl.so
-vendor/lib/hw/audio.primary.default.so
+# Disabled (provided by LineageOS AIDL/system vendor_available): vendor/lib/hw/android.hardware.audio.effect@6.0-impl.so
+# Disabled (provided by LineageOS AIDL/system vendor_available): vendor/lib/hw/android.hardware.audio.effect@7.0-impl.so
+# Disabled (provided by LineageOS AIDL/system vendor_available): vendor/lib/hw/audio.primary.default.so
 vendor/lib/hw/audio.primary.mediatek.so
 vendor/lib/hw/audio.primary.mt6789.so
 vendor/lib/hw/audio.r_submix.default.so
 vendor/lib/hw/audio.r_submix.mediatek.so
 vendor/lib/hw/audio.r_submix.mt6789.so
-vendor/lib/hw/audio.usb.default.so
+# Disabled (provided by LineageOS AIDL/system vendor_available): vendor/lib/hw/audio.usb.default.so
 vendor/lib/audio_common-aidl-cpp.so
-vendor/lib/audioclient-types-aidl-cpp.so
-vendor/lib/framework-permission-aidl-cpp.so
+# Disabled (provided by LineageOS AIDL/system vendor_available): vendor/lib/audioclient-types-aidl-cpp.so
+# Disabled (provided by LineageOS AIDL/system vendor_available): vendor/lib/framework-permission-aidl-cpp.so
 vendor/lib/libaedv.so
-vendor/lib/libalsautils.so
-vendor/lib/libaudioclient_aidl_conversion.so
+# Disabled (provided by LineageOS AIDL/system vendor_available): vendor/lib/libalsautils.so
+# Disabled (provided by LineageOS AIDL/system vendor_available): vendor/lib/libaudioclient_aidl_conversion.so
 # Disabled (provided by LineageOS vendor_available): vendor/lib/libaudiofoundation.so
 vendor/lib/libaudiotoolkit_vendor.so
 vendor/lib/libbwc.so
 vendor/lib/libladder.so
 # Disabled (provided by LineageOS vendor_available): vendor/lib/libshmemcompat.so
 # Disabled (provided by LineageOS vendor_available): vendor/lib/libshmemutil.so
-vendor/lib/shared-file-region-aidl-cpp.so
+# Disabled (provided by LineageOS AIDL/system vendor_available): vendor/lib/shared-file-region-aidl-cpp.so
 vendor/lib/vendor.mediatek.hardware.audio@6.1.so
 vendor/lib/vendor.mediatek.hardware.audio@7.1.so
-vendor/lib64/hw/android.hardware.audio.effect@6.0-impl.so
-vendor/lib64/hw/android.hardware.audio.effect@7.0-impl.so
-vendor/lib64/hw/audio.primary.default.so
+# Disabled (provided by LineageOS AIDL/system vendor_available): vendor/lib64/hw/android.hardware.audio.effect@6.0-impl.so
+# Disabled (provided by LineageOS AIDL/system vendor_available): vendor/lib64/hw/android.hardware.audio.effect@7.0-impl.so
+# Disabled (provided by LineageOS AIDL/system vendor_available): vendor/lib64/hw/audio.primary.default.so
 vendor/lib64/hw/audio.primary.mediatek.so
 vendor/lib64/hw/audio.primary.mt6789.so
 vendor/lib64/hw/audio.r_submix.default.so
 vendor/lib64/hw/audio.r_submix.mediatek.so
 vendor/lib64/hw/audio.r_submix.mt6789.so
-vendor/lib64/hw/audio.usb.default.so
+# Disabled (provided by LineageOS AIDL/system vendor_available): vendor/lib64/hw/audio.usb.default.so
 vendor/lib64/audio_common-aidl-cpp.so
-vendor/lib64/audioclient-types-aidl-cpp.so
-vendor/lib64/framework-permission-aidl-cpp.so
+# Disabled (provided by LineageOS AIDL/system vendor_available): vendor/lib64/audioclient-types-aidl-cpp.so
+# Disabled (provided by LineageOS AIDL/system vendor_available): vendor/lib64/framework-permission-aidl-cpp.so
 vendor/lib64/libaedv.so
-vendor/lib64/libalsautils.so
-vendor/lib64/libaudioclient_aidl_conversion.so
+# Disabled (provided by LineageOS AIDL/system vendor_available): vendor/lib64/libalsautils.so
+# Disabled (provided by LineageOS AIDL/system vendor_available): vendor/lib64/libaudioclient_aidl_conversion.so
 # Disabled (provided by LineageOS vendor_available): vendor/lib64/libaudiofoundation.so
 vendor/lib64/libaudiotoolkit_vendor.so
 vendor/lib64/libbwc.so
 vendor/lib64/libladder.so
 # Disabled (provided by LineageOS vendor_available): vendor/lib64/libshmemcompat.so
 # Disabled (provided by LineageOS vendor_available): vendor/lib64/libshmemutil.so
-vendor/lib64/shared-file-region-aidl-cpp.so
+# Disabled (provided by LineageOS AIDL/system vendor_available): vendor/lib64/shared-file-region-aidl-cpp.so
 vendor/lib64/vendor.mediatek.hardware.audio@6.1.so
 vendor/lib64/vendor.mediatek.hardware.audio@7.1.so
 
@@ -58,13 +58,13 @@ vendor/lib/soundfx/libdtsaudio.so
 vendor/lib/soundfx/libdynproc.so
 vendor/lib/soundfx/libhapticgenerator.so
 vendor/lib/libdts-eagle-shared.so
-vendor/lib/libvibrator.so
+# Disabled (provided by LineageOS AIDL/system vendor_available): vendor/lib/libvibrator.so
 vendor/lib64/soundfx/libaudiopreprocessing_mtk.so
 vendor/lib64/soundfx/libdtsaudio.so
 vendor/lib64/soundfx/libdynproc.so
 vendor/lib64/soundfx/libhapticgenerator.so
 vendor/lib64/libdts-eagle-shared.so
-vendor/lib64/libvibrator.so
+# Disabled (provided by LineageOS AIDL/system vendor_available): vendor/lib64/libvibrator.so
 
 # Audio configs
 etc/audio_effects.conf
@@ -215,18 +215,18 @@ vendor/etc/audio_param/Volume_ParamUnitDesc.xml
 vendor/bin/hw/android.hardware.bluetooth@1.1-service-mediatek
 vendor/etc/init/android.hardware.bluetooth@1.1-service-mediatek.rc
 vendor/lib/libbluetooth_mtk.so
-vendor/lib/libbt-vendor.so
+# Disabled (provided by LineageOS AIDL/system vendor_available): vendor/lib/libbt-vendor.so
 vendor/lib/libnvram.so
 vendor/lib/libnvram_sec.so
 vendor/lib64/libbluetooth_mtk.so
-vendor/lib64/libbt-vendor.so
+# Disabled (provided by LineageOS AIDL/system vendor_available): vendor/lib64/libbt-vendor.so
 vendor/lib64/libnvram.so
 vendor/lib64/libnvram_sec.so
 
 # Bluetooth (A2DP)
 vendor/lib/hw/android.hardware.bluetooth.audio@2.0-impl.so
 vendor/lib/hw/android.hardware.bluetooth.audio@2.1-impl.so
-vendor/lib/hw/audio.bluetooth.default.so
+# Disabled (provided by LineageOS AIDL/system vendor_available): vendor/lib/hw/audio.bluetooth.default.so
 vendor/lib/hw/vendor.mediatek.hardware.bluetooth.audio@2.1-impl.so
 vendor/lib/hw/vendor.mediatek.hardware.bluetooth.audio@2.2-impl.so
 vendor/lib/libbluetooth_audio_session.so
@@ -235,7 +235,7 @@ vendor/lib/vendor.mediatek.hardware.bluetooth.audio@2.1.so
 vendor/lib/vendor.mediatek.hardware.bluetooth.audio@2.2.so
 vendor/lib64/hw/android.hardware.bluetooth.audio@2.0-impl.so
 vendor/lib64/hw/android.hardware.bluetooth.audio@2.1-impl.so
-vendor/lib64/hw/audio.bluetooth.default.so
+# Disabled (provided by LineageOS AIDL/system vendor_available): vendor/lib64/hw/audio.bluetooth.default.so
 vendor/lib64/hw/vendor.mediatek.hardware.bluetooth.audio@2.1-impl.so
 vendor/lib64/hw/vendor.mediatek.hardware.bluetooth.audio@2.2-impl.so
 vendor/lib64/libbluetooth_audio_session.so
@@ -675,7 +675,7 @@ vendor/lib/libjpeg-alpha_vendor.so
 # Duplicate module: vendor/lib/libmtkcam_tuning_utils.so
 # Duplicate module: vendor/lib/libmtkcam_ulog.so
 # Duplicate module: vendor/lib/libpq_prot.so
-vendor/lib/libsensorndkbridge.so
+# Disabled (provided by LineageOS AIDL/system vendor_available): vendor/lib/libsensorndkbridge.so
 vendor/lib/libtneclient.so
 vendor/lib/libtranlog.so
 # Duplicate module: vendor/lib/pblcgc02m1_mipi_raw_IdxMgr.so
@@ -1548,7 +1548,7 @@ vendor/lib64/libmtkisp_metadata.so
 # Duplicate module: vendor/lib64/libpq_prot.so
 # Duplicate module: vendor/lib64/libsegmention.so
 # Duplicate module: vendor/lib64/libsegmentionPre.so
-vendor/lib64/libsensorndkbridge.so
+# Disabled (provided by LineageOS AIDL/system vendor_available): vendor/lib64/libsensorndkbridge.so
 # Duplicate module: vendor/lib64/libsmartdetector.so
 # Duplicate module: vendor/lib64/libst_mobile.so
 # Duplicate module: vendor/lib64/libstblur_capture_api.so
@@ -1594,7 +1594,7 @@ vendor/lib64/vendor.mediatek.hardware.power@2.0.so
 vendor/firmware/lib3a.ccu
 
 # CAS
-vendor/bin/hw/android.hardware.cas@1.2-service-lazy
+# Disabled (provided by LineageOS AIDL/system vendor_available): vendor/bin/hw/android.hardware.cas@1.2-service-lazy
 vendor/etc/init/android.hardware.cas@1.2-service-lazy.rc
 vendor/etc/vintf/manifest/android.hardware.cas@1.2-service-lazy.xml
 
@@ -1654,7 +1654,7 @@ vendor/lib/hw/mt6789/gralloc.common.so
 vendor/lib/hw/mt6789/vendor.mediatek.hardware.pq@2.15-impl.so
 vendor/lib/hw/mt6789/vulkan.mali.so
 # Duplicate module: vendor/lib/hw/gralloc.common.so
-vendor/lib/hw/gralloc.default.so
+# Disabled (provided by LineageOS AIDL/system vendor_available): vendor/lib/hw/gralloc.default.so
 vendor/lib/hw/vendor.mediatek.hardware.mms@1.6-impl.so
 # Duplicate module: vendor/lib/hw/vendor.mediatek.hardware.pq@2.15-impl.so
 # Duplicate module: vendor/lib/hw/vulkan.mali.so
@@ -1710,7 +1710,7 @@ vendor/lib64/hw/mt6789/gralloc.common.so
 vendor/lib64/hw/mt6789/vendor.mediatek.hardware.pq@2.15-impl.so
 vendor/lib64/hw/mt6789/vulkan.mali.so
 # Duplicate module: vendor/lib64/hw/gralloc.common.so
-vendor/lib64/hw/gralloc.default.so
+# Disabled (provided by LineageOS AIDL/system vendor_available): vendor/lib64/hw/gralloc.default.so
 vendor/lib64/hw/hwcomposer.mtk_common.so
 vendor/lib64/hw/hwcomposer.mtk_fold.so
 vendor/lib64/hw/vendor.mediatek.hardware.mms@1.6-impl.so
@@ -1773,13 +1773,13 @@ vendor/etc/init/android.hardware.drm@1.4-service.clearkey.rc
 vendor/etc/init/android.hardware.drm@1.4-service.widevine.rc
 vendor/etc/vintf/manifest/manifest_android.hardware.drm@1.4-service.clearkey.xml
 vendor/etc/vintf/manifest/manifest_android.hardware.drm@1.4-service.widevine.xml
-vendor/lib/mediacas/libclearkeycasplugin.so
+# Disabled (provided by LineageOS AIDL/system vendor_available): vendor/lib/mediacas/libclearkeycasplugin.so
 vendor/lib/mediadrm/libdrmclearkeyplugin.so
 vendor/lib/mediadrm/libmockdrmcryptoplugin.so
 vendor/lib/mediadrm/libwvdrmengine.so
 vendor/lib/liboemcrypto.so
 vendor/lib/libwvhidl.so
-vendor/lib64/mediacas/libclearkeycasplugin.so
+# Disabled (provided by LineageOS AIDL/system vendor_available): vendor/lib64/mediacas/libclearkeycasplugin.so
 vendor/lib64/mediadrm/libdrmclearkeyplugin.so
 vendor/lib64/mediadrm/libmockdrmcryptoplugin.so
 vendor/lib64/mediadrm/libwvdrmengine.so
@@ -1871,8 +1871,8 @@ vendor/lib64/vendor.mediatek.hardware.keymaster_attestation@1.1.so
 vendor/bin/hw/android.hardware.lights-service.mediatek
 
 # Local time
-vendor/lib/hw/local_time.default.so
-vendor/lib64/hw/local_time.default.so
+# Disabled (provided by LineageOS AIDL/system vendor_available): vendor/lib/hw/local_time.default.so
+# Disabled (provided by LineageOS AIDL/system vendor_available): vendor/lib64/hw/local_time.default.so
 
 # Media
 etc/seccomp_policy/mediacodec.policy
@@ -1987,9 +1987,9 @@ vendor/lib64/vendor.mediatek.hardware.mmagent@1.1.so
 # NFC
 vendor/bin/hw/android.hardware.nfc_snxxx@1.2-service
 vendor/etc/init/android.hardware.nfc_snxxx@1.2-service.rc
-vendor/lib64/nfc_nci_nxp_snxxx.so
-vendor/lib64/vendor.nxp.nxpese@1.0.so
-vendor/lib64/vendor.nxp.nxpnfc@2.0.so
+# Disabled (provided by LineageOS AIDL/system vendor_available): vendor/lib64/nfc_nci_nxp_snxxx.so
+# Disabled (provided by LineageOS AIDL/system vendor_available): vendor/lib64/vendor.nxp.nxpese@1.0.so
+# Disabled (provided by LineageOS AIDL/system vendor_available): vendor/lib64/vendor.nxp.nxpnfc@2.0.so
 
 # NFC configs
 vendor/etc/libnfc-nci.conf
@@ -2027,13 +2027,13 @@ system_ext/lib64/vendor.mediatek.hardware.mtkpower-V1-ndk.so
 vendor/bin/hw/vendor.mediatek.hardware.mtkpower@1.0-service
 vendor/etc/init/vendor.mediatek.hardware.mtkpower@1.0-init.rc
 vendor/etc/init/vendor.mediatek.hardware.mtkpower@1.0-service.rc
-vendor/lib/hw/power.default.so
+# Disabled (provided by LineageOS AIDL/system vendor_available): vendor/lib/hw/power.default.so
 vendor/lib/hw/vendor.mediatek.hardware.mtkpower@1.2-impl.so
 vendor/lib/libpower_timer.so
 vendor/lib/vendor.mediatek.hardware.mtkpower@1.0.so
 vendor/lib/vendor.mediatek.hardware.mtkpower@1.1.so
 vendor/lib/vendor.mediatek.hardware.mtkpower@1.2.so
-vendor/lib64/hw/power.default.so
+# Disabled (provided by LineageOS AIDL/system vendor_available): vendor/lib64/hw/power.default.so
 vendor/lib64/hw/vendor.mediatek.hardware.mtkpower@1.2-impl.so
 vendor/lib64/libpower_timer.so
 vendor/lib64/vendor.mediatek.hardware.mtkpower@1.0.so
@@ -2146,8 +2146,8 @@ vendor/lib64/vendor.mediatek.hardware.clientapi@1.0.so
 vendor/lib64/vendor.mediatek.hardware.videotelephony@1.0.so
 
 # RenderScript
-vendor/lib/hw/android.hardware.renderscript@1.0-impl.so
-vendor/lib64/hw/android.hardware.renderscript@1.0-impl.so
+# Disabled (provided by LineageOS AIDL/system vendor_available): vendor/lib/hw/android.hardware.renderscript@1.0-impl.so
+# Disabled (provided by LineageOS AIDL/system vendor_available): vendor/lib64/hw/android.hardware.renderscript@1.0-impl.so
 
 # Secure element
 vendor/bin/hw/android.hardware.secure_element@1.2-service-mediatek
@@ -2225,8 +2225,8 @@ vendor/etc/vintf/manifest/android.hardware.usb@1.2-service-mediatekv2.xml
 
 # Vibrator
 vendor/bin/hw/android.hardware.vibrator-service.mediatek
-vendor/lib/hw/vibrator.default.so
-vendor/lib64/hw/vibrator.default.so
+# Disabled (provided by LineageOS AIDL/system vendor_available): vendor/lib/hw/vibrator.default.so
+# Disabled (provided by LineageOS AIDL/system vendor_available): vendor/lib64/hw/vibrator.default.so
 vendor/lib64/libaacvibrator.so
 vendor/lib64/vendor.aac.hardware.richtap.vibrator-V1-ndk_platform.so
 
@@ -2239,12 +2239,12 @@ vendor/firmware/aw8624_rtp.bin
 # Wi-Fi
 vendor/bin/hw/android.hardware.wifi@1.0-service-lazy
 # Disabled stock hostapd (built from source): vendor/bin/hw/hostapd
-vendor/bin/hw/wpa_supplicant
-vendor/bin/hostapd_cli
+# Disabled (provided by LineageOS AIDL/system vendor_available): vendor/bin/hw/wpa_supplicant
+# Disabled (provided by LineageOS AIDL/system vendor_available): vendor/bin/hostapd_cli
 vendor/bin/wlan_assistant
 vendor/bin/wmt_launcher
 vendor/bin/wmt_loader
-vendor/bin/wpa_cli
+# Disabled (provided by LineageOS AIDL/system vendor_available): vendor/bin/wpa_cli
 vendor/etc/init/android.hardware.wifi.supplicant-service.rc
 vendor/etc/init/android.hardware.wifi@1.0-service-lazy.rc
 vendor/etc/init/init.wlan_drv.rc
@@ -2255,7 +2255,7 @@ vendor/etc/vintf/manifest/android.hardware.wifi@1.0-service.xml
 vendor/lib/libkeystore-wifi-hidl.so
 vendor/lib64/libkeystore-engine-wifi-hidl.so
 vendor/lib64/libkeystore-wifi-hidl.so
-vendor/lib64/libwifi-hal.so
+# Disabled (provided by LineageOS AIDL/system vendor_available): vendor/lib64/libwifi-hal.so
 # vendor/lib64/vendor.transsion.hardware.wifi.hostapd@1.0.so
 
 # Wi-Fi configs
@@ -2343,7 +2343,7 @@ vendor/bin/doeapp-memtester
 vendor/bin/doeapp-sat
 vendor/bin/dtc_vendor
 # Duplicate module: vendor/bin/dumpfaultd.mt6789
-vendor/bin/dumpsys
+# Disabled (provided by LineageOS AIDL/system vendor_available): vendor/bin/dumpsys
 vendor/bin/eara_io_service
 vendor/bin/em_hidl
 vendor/bin/factory
@@ -3499,7 +3499,7 @@ vendor/firmware/soc_fm_v1_coeff.bin
 vendor/firmware/soc_fm_v1_patch.bin
 vendor/firmware/wifi.cfg
 # vendor/framework/com.transsion.tranfacsdk.jar
-vendor/lib/hw/audio_policy.stub.so
+# Disabled (provided by LineageOS AIDL/system vendor_available): vendor/lib/hw/audio_policy.stub.so
 vendor/lib/hw/awinic.audio.effect.so
 # Disabled Transsion proprietary face unlock HAL: vendor/lib/hw/face.default.so
 vendor/lib/hw/libMcGatekeeper.so
@@ -3605,7 +3605,7 @@ vendor/lib/libapu_mdw.so
 vendor/lib/libapu_mdw_batch.so
 vendor/lib/libapusys.so
 vendor/lib/libapusys_edma.so
-vendor/lib/libarmnn.so
+# Disabled (provided by LineageOS AIDL/system vendor_available): vendor/lib/libarmnn.so
 vendor/lib/libarmnn_ndk.mtk.vndk.so
 vendor/lib/libasn1c_core.so
 vendor/lib/libasn1c_mapi.so
@@ -3744,7 +3744,7 @@ vendor/lib/libvpu5.so
 # Duplicate module: vendor/lib/libvpudv3a_vcodec.so
 # Disabled (provided by LineageOS vendor_available): vendor/lib/libvpx.so
 vendor/lib/libwapi.so
-vendor/lib/libwpa_client.so
+# Disabled (provided by LineageOS AIDL/system vendor_available): vendor/lib/libwpa_client.so
 vendor/lib/meta_wifi_data.so
 # Duplicate module: vendor/lib/pblcgc02m1_mipi_raw_tuning.so
 # Duplicate module: vendor/lib/pblcgc02m1macro_mipi_raw_tuning.so
@@ -3766,7 +3766,7 @@ vendor/lib/vendor.mediatek.hardware.power@1.1.so
 # vendor/lib/vendor.transsion.hardware.trandatacenter@1.0.so
 # vendor/lib/vendor.transsion.hardware.trannet-V1-ndk_platform.so
 vendor/lib64/hw/mt6789/vendor.mediatek.hardware.camera.ccap@1.0-impl.so
-vendor/lib64/hw/audio_policy.stub.so
+# Disabled (provided by LineageOS AIDL/system vendor_available): vendor/lib64/hw/audio_policy.stub.so
 vendor/lib64/hw/awinic.audio.effect.so
 # Disabled Transsion proprietary face unlock HAL: vendor/lib64/hw/face.default.so
 vendor/lib64/hw/haptic_core.default.so
@@ -3916,7 +3916,7 @@ vendor/lib64/libapu_mdw.so
 vendor/lib64/libapu_mdw_batch.so
 vendor/lib64/libapusys.so
 vendor/lib64/libapusys_edma.so
-vendor/lib64/libarmnn.so
+# Disabled (provided by LineageOS AIDL/system vendor_available): vendor/lib64/libarmnn.so
 vendor/lib64/libarmnn_ndk.mtk.vndk.so
 vendor/lib64/libasn1c_core.so
 vendor/lib64/libasn1c_mapi.so
@@ -4072,7 +4072,7 @@ vendor/lib64/libvpu.so
 vendor/lib64/libvpu5.so
 vendor/lib64/libwapi.so
 vendor/lib64/libwifitest.so
-vendor/lib64/libwpa_client.so
+# Disabled (provided by LineageOS AIDL/system vendor_available): vendor/lib64/libwpa_client.so
 vendor/lib64/libwpfa.so
 # Disabled (provided by AOSP vendor_available): vendor/lib64/libz_stable.so
 vendor/lib64/meta_wifi_data.so
