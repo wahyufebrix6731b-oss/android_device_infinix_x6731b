@@ -1903,7 +1903,7 @@ system_ext/lib64/libsf_cpupolicy.so
 system_ext/lib64/libstagefright_wfd_mtk.so
 vendor/bin/hw/android.hardware.media.c2@1.2-mediatek
 vendor/bin/hw/android.hardware.media.c2@1.2-mediatek-64b
-vendor/bin/hw/android.hardware.media.omx@1.0-service
+# Disabled (built from AOSP/LineageOS source): vendor/bin/hw/android.hardware.media.omx@1.0-service
 vendor/bin/vpud
 vendor/etc/init/android.hardware.media.c2@1.2-mediatek.rc
 vendor/etc/seccomp_policy/mediacodec.policy
@@ -2328,8 +2328,8 @@ vendor/bin/atcid
 vendor/bin/audiocmdservice_atci
 vendor/bin/autobt
 vendor/bin/bip_ap
-vendor/bin/boringssl_self_test32
-vendor/bin/boringssl_self_test64
+# Disabled (built from AOSP/LineageOS source): vendor/bin/boringssl_self_test32
+# Disabled (built from AOSP/LineageOS source): vendor/bin/boringssl_self_test64
 vendor/bin/bt_dump
 vendor/bin/ccci_fsd
 vendor/bin/chg_sence
