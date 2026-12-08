@@ -4139,9 +4139,9 @@ vendor/lib64/libpixelflinger.so
 
 # Required prebuilt shared libraries for DRM & Camera
 # Disabled (already installed by hardware/mediatek or source tree): vendor/lib/libprotobuf-cpp-full-3.9.1.so
-# Disabled (already installed by hardware/mediatek or source tree): vendor/lib/libprotobuf-cpp-lite-3.9.1.so
+vendor/lib/libprotobuf-cpp-lite-3.9.1.so
 # Disabled (already installed by hardware/mediatek or source tree): vendor/lib64/libprotobuf-cpp-full-3.9.1.so
-# Disabled (already installed by hardware/mediatek or source tree): vendor/lib64/libprotobuf-cpp-lite-3.9.1.so
+vendor/lib64/libprotobuf-cpp-lite-3.9.1.so
 
 # Normalized GNSS, Camera HAL, and C++ runtime prebuilts
 vendor/lib64/hw/android.hardware.gnss-impl-mediatek.so
