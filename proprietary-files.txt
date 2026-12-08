@@ -1851,7 +1851,7 @@ vendor/bin/hw/android.hardware.health@2.1-service
 vendor/bin/fuelgauged
 vendor/etc/init/android.hardware.health@2.1-service.rc
 vendor/etc/init/fuelgauged_init.rc
-vendor/etc/vintf/manifest/android.hardware.health@2.1.xml
+# Disabled (duplicate install target in LineageOS): vendor/etc/vintf/manifest/android.hardware.health@2.1.xml
 
 # Keymaster
 vendor/bin/hw/vendor.mediatek.hardware.keymaster_attestation@1.1-service
