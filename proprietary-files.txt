@@ -1596,7 +1596,7 @@ vendor/firmware/lib3a.ccu
 # CAS
 # Disabled (provided by LineageOS AIDL/system vendor_available): vendor/bin/hw/android.hardware.cas@1.2-service-lazy
 vendor/etc/init/android.hardware.cas@1.2-service-lazy.rc
-vendor/etc/vintf/manifest/android.hardware.cas@1.2-service-lazy.xml
+# Disabled (already installed by HAL/source tree): vendor/etc/vintf/manifest/android.hardware.cas@1.2-service-lazy.xml
 
 # Display
 # Duplicate module: system_ext/lib/vendor.mediatek.hardware.mms@1.0.so
